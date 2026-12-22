@@ -1,0 +1,207 @@
+{
+  "tasks": 20,
+  "passed": 20,
+  "rows": [
+    {
+      "task": "Compare abstract deadline and final report deadline",
+      "expected": [
+        "18 August",
+        "10 November"
+      ],
+      "passed": true,
+      "status": "approved",
+      "memory_hits": 0,
+      "evidence": "The project abstract deadline is 18 August 2026 at 4 pm. Submit the abstract as a single PDF through the project portal. The final project report deadline is 10 November 2026 at 5 pm. The team leader uploads a single PDF to the report portal."
+    },
+    {
+      "task": "Compare statistics.mean and statistics.median",
+      "expected": [
+        "arithmetic mean",
+        "middle value"
+      ],
+      "passed": true,
+      "status": "rejected",
+      "memory_hits": 1,
+      "evidence": "Return the sample arithmetic mean of data. Return the median (middle value) of numeric data. When the number of data points is odd, return the middle data point."
+    },
+    {
+      "task": "Compare queue.PriorityQueue and queue.LifoQueue",
+      "expected": [
+        "priority order",
+        "most recently"
+      ],
+      "passed": true,
+      "status": "approved",
+      "memory_hits": 1,
+      "evidence": "Variant of Queue that retrieves open entries in priority order (lowest first). Entries are typically tuples of the form: (priority number, data). Variant of Queue that retrieves most recently added entries first."
+    },
+    {
+      "task": "Compare the first review and the second review",
+      "expected": [
+        "September",
+        "October"
+      ],
+      "passed": true,
+      "status": "rejected",
+      "memory_hits": 2,
+      "evidence": "The first project review takes place on 8 September 2026 in Seminar Hall B. Bring a working prototype and the project plan. The second project review is on 13 October 2026 in Lab 3. Demonstrate one complete workflow and a failure case."
+    },
+    {
+      "task": "Compare json.dumps and json.loads",
+      "expected": [
+        "Serialize",
+        "Deserialize"
+      ],
+      "passed": true,
+      "status": "approved",
+      "memory_hits": 2,
+      "evidence": "Serialize ``obj`` to a JSON formatted ``str``. If ``skipkeys`` is true then ``dict`` keys that are not basic types (``str``, ``int``, ``float``, ``bool``, ``None``) will be skipped instead of raising a ``TypeError``. Deserialize ``s`` (a ``str``, ``bytes`` or ``bytearray`` instance containing a JSON document) to a Python object. ``object_hook`` is an optional function that will be called with the result of any object literal decode (a ``dict``)."
+    },
+    {
+      "task": "Explain project evaluation",
+      "expected": [
+        "40 marks"
+      ],
+      "passed": true,
+      "status": "rejected",
+      "memory_hits": 0,
+      "evidence": "The project evaluation awards 40 marks for implementation, 25 marks for testing, 20 marks for the report and 15 marks for the viva. The maximum score is 100 marks."
+    },
+    {
+      "task": "What is the project team size?",
+      "expected": [
+        "three or four"
+      ],
+      "passed": true,
+      "status": "approved",
+      "memory_hits": 0,
+      "evidence": "A project team must have three or four students. Each team registers one mentor and one team leader."
+    },
+    {
+      "task": "When is team registration due?",
+      "expected": [
+        "12 August"
+      ],
+      "passed": true,
+      "status": "rejected",
+      "memory_hits": 2,
+      "evidence": "The team registration deadline is 12 August 2026. Submit the team list to the project coordinator."
+    },
+    {
+      "task": "How long is the viva?",
+      "expected": [
+        "20 minutes"
+      ],
+      "passed": true,
+      "status": "approved",
+      "memory_hits": 0,
+      "evidence": "The final viva lasts 20 minutes per team. The presentation takes eight minutes and the remaining twelve minutes are for questions."
+    },
+    {
+      "task": "Where is demo day?",
+      "expected": [
+        "central auditorium"
+      ],
+      "passed": true,
+      "status": "rejected",
+      "memory_hits": 0,
+      "evidence": "Project demo day is on 16 November 2026 in the central auditorium. The poster size is A2."
+    },
+    {
+      "task": "How many library books can I borrow?",
+      "expected": [
+        "six"
+      ],
+      "passed": true,
+      "status": "approved",
+      "memory_hits": 0,
+      "evidence": "A final year student can borrow up to six library books at a time. The library loan period is fourteen days."
+    },
+    {
+      "task": "What is the lab opening time?",
+      "expected": [
+        "9 am"
+      ],
+      "passed": true,
+      "status": "rejected",
+      "memory_hits": 0,
+      "evidence": "The computing lab opens at 9 am and closes at 6 pm from Monday to Friday. Carry your student ID card."
+    },
+    {
+      "task": "What are the required project repository files?",
+      "expected": [
+        "source code"
+      ],
+      "passed": true,
+      "status": "approved",
+      "memory_hits": 1,
+      "evidence": "The project repository must include source code, installation instructions, a licence and a test dataset. Do not commit private keys or personal data."
+    },
+    {
+      "task": "When are mentor meetings?",
+      "expected": [
+        "Friday"
+      ],
+      "passed": true,
+      "status": "rejected",
+      "memory_hits": 0,
+      "evidence": "Teams meet their mentor every Friday at 3 pm. The team leader records decisions in the progress log."
+    },
+    {
+      "task": "What does heapq.heappop do?",
+      "expected": [
+        "smallest"
+      ],
+      "passed": true,
+      "status": "approved",
+      "memory_hits": 0,
+      "evidence": "Pop the smallest item off the heap, maintaining the heap invariant."
+    },
+    {
+      "task": "What is a deep copy operation?",
+      "expected": [
+        "Deep copy"
+      ],
+      "passed": true,
+      "status": "rejected",
+      "memory_hits": 0,
+      "evidence": "Two problems often exist with deep copy operations that don't exist with shallow copy operations: a) recursive objects (compound objects that, directly or indirectly, contain a reference to themselves) may cause a recursive loop b) because deep copy copies *everything* it may copy too much, e.g."
+    },
+    {
+      "task": "How does textwrap.shorten work?",
+      "expected": [
+        "truncate"
+      ],
+      "passed": true,
+      "status": "approved",
+      "memory_hits": 0,
+      "evidence": "Collapse and truncate the given text to fit in the given width. The text first has its whitespace collapsed."
+    },
+    {
+      "task": "What is the deadline for the abstract?",
+      "expected": [
+        "18 August"
+      ],
+      "passed": true,
+      "status": "rejected",
+      "memory_hits": 1,
+      "evidence": "The project abstract deadline is 18 August 2026 at 4 pm. Submit the abstract as a single PDF through the project portal."
+    },
+    {
+      "task": "How much does a hostel room cost?",
+      "expected": [],
+      "passed": true,
+      "status": "unsupported",
+      "memory_hits": 0,
+      "evidence": ""
+    },
+    {
+      "task": "What is the canteen breakfast menu?",
+      "expected": [],
+      "passed": true,
+      "status": "unsupported",
+      "memory_hits": 0,
+      "evidence": ""
+    }
+  ]
+}

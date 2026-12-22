@@ -1,0 +1,22 @@
+[
+ ["Compare abstract deadline and final report deadline", ["18 August","10 November"]],
+ ["Compare statistics.mean and statistics.median", ["arithmetic mean","middle value"]],
+ ["Compare queue.PriorityQueue and queue.LifoQueue", ["priority order","most recently"]],
+ ["Compare the first review and the second review", ["September","October"]],
+ ["Compare json.dumps and json.loads", ["Serialize","Deserialize"]],
+ ["Explain project evaluation", ["40 marks"]],
+ ["What is the project team size?", ["three or four"]],
+ ["When is team registration due?", ["12 August"]],
+ ["How long is the viva?", ["20 minutes"]],
+ ["Where is demo day?", ["central auditorium"]],
+ ["How many library books can I borrow?", ["six"]],
+ ["What is the lab opening time?", ["9 am"]],
+ ["What are the required project repository files?", ["source code"]],
+ ["When are mentor meetings?", ["Friday"]],
+ ["What does heapq.heappop do?", ["smallest"]],
+ ["What is a deep copy operation?", ["Deep copy"]],
+ ["How does textwrap.shorten work?", ["truncate"]],
+ ["What is the deadline for the abstract?", ["18 August"]],
+ ["How much does a hostel room cost?", []],
+ ["What is the canteen breakfast menu?", []]
+]

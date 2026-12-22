@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Project Lab · B.Tech AI</title>
+    <link rel="stylesheet" href="/static/style.css" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2309554d'/%3E%3Cpath d='M8 21L16 7L24 21Z' stroke='white' stroke-width='3' fill='none'/%3E%3C/svg%3E"
+    />
+    <script src="/static/lab.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <div class="wrap nav">
+        <a class="brand" href="#agents"
+          ><svg width="33" height="33" viewBox="0 0 40 40" aria-hidden="true">
+            <rect width="40" height="40" rx="11" fill="#09554d" />
+            <path
+              d="M9 28L20 9L31 28H9ZM15 28L23 15"
+              stroke="#efffd5"
+              stroke-width="3"
+              stroke-linejoin="round"
+              fill="none"
+            /></svg
+          >Project Lab</a
+        >
+        <nav><a class="active" href="#agents">Agent Orchestration System</a></nav>
+        <small id="environment" class="pill">Starting up</small>
+      </div>
+    </header>
+    <main class="wrap">
+      <p id="error" role="alert" hidden></p>
+      <section id="agents">
+        <div class="hero">
+          <p class="kicker">01 &nbsp; / &nbsp; AGENT ORCHESTRATION</p>
+          <h1>Build a research brief</h1>
+          <p>
+            Follow the supervisor, researcher, writer and reviewer. You decide whether to release
+            the result.
+          </p>
+        </div>
+        <div class="grid">
+          <div class="stack">
+            <form class="card" id="runForm">
+              <label for="task">Research task</label>
+              <textarea required minlength="3" maxlength="320" id="task" rows="3">
+Compare abstract deadline and final report deadline</textarea>
+              <div class="choices" data-target="task">
+                <button type="button">Compare statistics.mean and statistics.median</button
+                ><button type="button">Explain project evaluation</button>
+              </div>
+              <div class="actions">
+                <select id="source" aria-label="Research source">
+                  <option value="local">Local documents</option>
+                  <option value="wiki">Wikipedia · online</option>
+                </select>
+                <button class="primary" type="submit">Run agents <b>→</b></button>
+              </div>
+              <p class="hint" id="onlineNote" hidden>
+                Wikipedia receives the search topic. Enter public information only.
+              </p>
+              <label class="live" hidden
+                ><input type="checkbox" id="agentModel" /> Send evidence to a model for a draft
+                summary</label
+              >
+            </form>
+            <article class="card" id="brief" aria-live="polite">
+              <div class="line">
+                <h2>Research brief</h2>
+                <span class="tag">Draft</span>
+              </div>
+              <p>
+                Run a task to review the findings, check each source and choose whether to enable
+                the download.
+              </p>
+            </article>
+          </div>
+          <aside class="stack">
+            <div class="card">
+              <div class="line">
+                <h2>Run timeline</h2>
+                <small id="runState">Ready</small>
+              </div>
+              <div id="timeline"></div>
+              <p class="hint" id="timing">
+                Steps are saved locally so you can return to a pending decision.
+              </p>
+            </div>
+            <div class="card">
+              <h2>Recent work</h2>
+              <div id="history"></div>
+            </div>
+          </aside>
+        </div>
+      </section>
+      
+      
+      <footer>
+        <span>B.Tech AI projects &nbsp; / &nbsp; Campus rules and dates are fictional.</span
+        ><a href="/docs" target="_blank" rel="noopener">API explorer</a>
+      </footer>
+    </main>
+  </body>
+</html>
